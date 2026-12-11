@@ -201,6 +201,10 @@ mypy src/synthkit
 - `check` compares every synthetic row with every real row, so a million-row check takes
   real time.
 
+## Built with
+
+Developed with [Claude Code](https://claude.com/claude-code) as an AI pair programmer.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
